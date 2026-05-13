@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arriendalo - Vista Cliente</title>
+    <meta
+      name="description"
+      content="Vista cliente del MVP de Arriendalo: explorar, revisar confianza y solicitar una reserva."
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="topbar-inner">
+          <a class="brand" href="./index.html#/">
+            <span class="brand-mark">A</span>
+            <span>Arriendalo</span>
+          </a>
+          <nav class="nav" aria-label="Navegacion cliente">
+            <a class="active" href="#explorar">Explorar</a>
+            <a href="#confianza">Confianza</a>
+            <a href="#solicitar">Solicitar</a>
+            <a href="./index.html#/mis-solicitudes">Mis solicitudes</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="hero" id="explorar">
+          <div>
+            <span class="tag good">Vista cliente</span>
+            <h1>Encuentra lo que necesitas sin comprarlo.</h1>
+            <p>
+              Explora herramientas, equipos para eventos y tecnologia disponible
+              cerca de ti. Revisa precio, reglas, reputacion y solicita una reserva
+              en minutos.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#catalogo">Ver productos</a>
+              <a class="btn sun" href="#solicitar">Solicitar reserva</a>
+            </div>
+            <div class="trust-grid">
+              <div class="trust-tile">
+                <strong>4.8</strong>
+                <span>rating promedio</span>
+              </div>
+              <div class="trust-tile">
+                <strong>12 min</strong>
+                <span>busqueda estimada</span>
+              </div>
+              <div class="trust-tile">
+                <strong>60%</strong>
+                <span>ahorro vs comprar</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-panel">
+            <img
+              src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=1200&q=80"
+              alt="Taladro profesional disponible para arrendar"
+            />
+            <div class="hero-panel-body">
+              <span class="tag good">Disponible esta semana</span>
+              <h2>Taladro percutor Bosch Pro</h2>
+              <p class="muted">
+                En Nunoa, con maletin, brocas y garantia sugerida visible antes
+                de solicitar.
+              </p>
+            </div>
+          </aside>
+        </section>
+
+        <section id="catalogo">
+          <div class="section-head">
+            <div>
+              <h2>Productos cerca de ti</h2>
+              <p>Catalogo inicial con datos falsos para presentar el flujo.</p>
+            </div>
+            <span class="tag">Demo MVP</span>
+          </div>
+
+          <div class="toolbar">
+            <input class="input" placeholder="Buscar: taladro, parlante, proyector..." />
+            <select class="select">
+              <option>Herramientas</option>
+              <option>Eventos</option>
+              <option>Tecnologia</option>
+            </select>
+            <select class="select">
+              <option>Nunoa</option>
+              <option>Providencia</option>
+              <option>La Florida</option>
+            </select>
+            <select class="select">
+              <option>Confianza alta</option>
+              <option>Menor precio</option>
+              <option>Disponible hoy</option>
+            </select>
+          </div>
+
+          <div class="grid">
+            <article class="card product-card">
+              <img
+                src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=1200&q=80"
+                alt="Taladro Bosch Pro"
+              />
+              <div class="product-body">
+                <div class="meta">
+                  <span class="tag good">Activo</span>
+                  <span class="tag">Herramientas</span>
+                  <span class="tag">Nunoa</span>
+                </div>
+                <h3 class="product-title">Taladro percutor Bosch Pro</h3>
+                <p class="muted">
+                  Incluye maletin, brocas y bateria revisada. Ideal para obra menor.
+                </p>
+                <div class="price-line">
+                  <div class="price">$8.500 <small>/ dia</small></div>
+                  <a class="btn primary" href="#solicitar">Reservar</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card product-card">
+              <img
+                src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=1200&q=80"
+                alt="Parlante JBL PartyBox"
+              />
+              <div class="product-body">
+                <div class="meta">
+                  <span class="tag good">Activo</span>
+                  <span class="tag">Eventos</span>
+                  <span class="tag">Providencia</span>
+                </div>
+                <h3 class="product-title">Parlante JBL PartyBox</h3>
+                <p class="muted">
+                  Equipo potente para cumpleanos, reuniones y eventos pequenos.
+                </p>
+                <div class="price-line">
+                  <div class="price">$22.000 <small>/ dia</small></div>
+                  <a class="btn primary" href="#solicitar">Reservar</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card product-card">
+              <img
+                src="https://images.unsplash.com/photo-1601944177325-f8867652837f?auto=format&fit=crop&w=1200&q=80"
+                alt="Proyector Epson Full HD"
+              />
+              <div class="product-body">
+                <div class="meta">
+                  <span class="tag warn">Revision</span>
+                  <span class="tag">Tecnologia</span>
+                  <span class="tag">La Florida</span>
+                </div>
+                <h3 class="product-title">Proyector Epson Full HD</h3>
+                <p class="muted">
+                  Para presentaciones, clases y cine en casa. Incluye HDMI y bolso.
+                </p>
+                <div class="price-line">
+                  <div class="price">$18.000 <small>/ dia</small></div>
+                  <a class="btn primary" href="#solicitar">Reservar</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="two-col" id="confianza" style="margin-top: 34px;">
+          <div>
+            <div class="detail-media">
+              <img
+                src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=1200&q=80"
+                alt="Herramientas revisadas antes de arrendar"
+              />
+            </div>
+          </div>
+
+          <aside class="panel sticky">
+            <div class="panel-body">
+              <span class="tag good">Confianza alta</span>
+              <h2>Antes de solicitar ves todo lo importante.</h2>
+              <div class="list">
+                <div class="list-item">
+                  <span class="brand-mark">1</span>
+                  <div>
+                    <strong>Oferente verificado</strong>
+                    <div class="muted">Nombre, comuna, rating y tiempo de respuesta.</div>
+                  </div>
+                </div>
+                <div class="list-item">
+                  <span class="brand-mark">2</span>
+                  <div>
+                    <strong>Reglas claras</strong>
+                    <div class="muted">Condiciones de uso, retiro y devolucion visibles.</div>
+                  </div>
+                </div>
+                <div class="list-item">
+                  <span class="brand-mark">3</span>
+                  <div>
+                    <strong>Garantia sugerida</strong>
+                    <div class="muted">Monto informado antes de coordinar el arriendo.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <section id="solicitar" style="margin-top: 34px;">
+          <div class="section-head">
+            <div>
+              <h2>Solicitar reserva</h2>
+              <p>Formulario cliente para enviar fechas y datos de contacto.</p>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <form class="panel">
+              <div class="panel-body">
+                <div class="form-grid">
+                  <label>
+                    Nombre
+                    <input class="input" placeholder="Ej: Ignacio Perez" />
+                  </label>
+                  <label>
+                    Telefono
+                    <input class="input" placeholder="+569..." />
+                  </label>
+                  <label>
+                    Fecha inicio
+                    <input class="input" type="date" value="2026-05-14" />
+                  </label>
+                  <label>
+                    Fecha termino
+                    <input class="input" type="date" value="2026-05-15" />
+                  </label>
+                  <label class="wide">
+                    Mensaje al oferente
+                    <textarea
+                      class="textarea"
+                      placeholder="Lo necesito para instalar repisas este fin de semana."
+                    ></textarea>
+                  </label>
+                </div>
+                <div class="button-row" style="margin-top: 16px;">
+                  <button class="btn primary" type="button">Enviar solicitud</button>
+                  <a class="btn ghost" href="./index.html#/reservar/taladro-pro">Abrir flujo funcional</a>
+                </div>
+              </div>
+            </form>
+
+            <aside class="panel">
+              <div class="panel-body">
+                <h2>Resumen</h2>
+                <div class="kpi-grid" style="grid-template-columns: 1fr 1fr;">
+                  <div class="kpi">
+                    <strong>$17.000</strong>
+                    <span>2 dias</span>
+                  </div>
+                  <div class="kpi">
+                    <strong>$25.000</strong>
+                    <span>garantia</span>
+                  </div>
+                </div>
+                <p class="muted">
+                  En el MVP esta solicitud queda pendiente y se coordina por
+                  WhatsApp asistido. En la version 2 se conecta pago protegido.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
